@@ -1,0 +1,4 @@
+Heater Condition,Actual P_max (W),R_heater (Ω),Estimated Health (%),Time to 98 °C (s),Maintenance Status
+100% New (2000 W),2000.0,26.45,100.0,181.5,HEALTHY
+80% Degraded (1600 W),1600.0,33.06,80.0,238.5,DEGRADING — Schedule Maintenance
+60% Critical (1200 W),1200.0,44.08,60.0,350.0,CRITICAL — Replace Heater

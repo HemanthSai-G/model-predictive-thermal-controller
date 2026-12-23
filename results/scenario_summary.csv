@@ -1,0 +1,33 @@
+Scenario,Controller,Rise Time (s),Overshoot (%),Settling Time (s),SS Error (C),IAE (C*s),ISE (C^2*s),TV(u) (%),Energy (kJ),Energy (Wh),Sat (%)
+1. Light Material Load (1 kg),PID,92.6,0.07,160.0,0.02,4111.0,184537.0,2545.0,506.6,140.71,13.3
+1. Light Material Load (1 kg),Fuzzy Logic,90.8,10.9,329.5,-0.28,6181.0,300963.0,315.0,500.1,138.92,10.7
+1. Light Material Load (1 kg),FF+PID,93.9,0.83,115.5,0.01,4180.0,201813.0,3000.0,506.8,140.77,0.3
+1. Light Material Load (1 kg),MPC,85.2,0.42,104.5,-0.02,3820.0,183058.0,842.0,508.8,141.33,17.5
+"2. Medium Material Load (3 kg, PID nominal)",PID,157.8,0.57,230.0,-0.02,6918.0,322026.0,2244.0,620.2,172.29,23.3
+"2. Medium Material Load (3 kg, PID nominal)",Fuzzy Logic,149.8,9.79,563.5,1.05,8922.0,424969.0,323.0,615.2,170.89,27.9
+"2. Medium Material Load (3 kg, PID nominal)",FF+PID,165.0,0.46,202.5,0.02,7316.0,354208.0,2997.0,616.6,171.27,0.2
+"2. Medium Material Load (3 kg, PID nominal)",MPC,149.2,0.39,183.0,-0.02,6637.0,320456.0,847.0,621.3,172.58,30.4
+3. Heavy Material Load (5 kg),PID,222.5,1.42,305.0,-0.03,9874.0,459602.0,3407.0,913.9,253.86,22.4
+3. Heavy Material Load (5 kg),Fuzzy Logic,213.1,9.44,705.5,0.03,11889.0,556999.0,368.0,902.2,250.6,30.6
+3. Heavy Material Load (5 kg),FF+PID,236.0,0.34,289.5,-0.03,10465.0,506586.0,4443.0,906.8,251.88,0.2
+3. Heavy Material Load (5 kg),MPC,213.1,0.39,261.5,-0.01,9481.0,457857.0,1288.0,913.9,253.86,28.9
+4. Sudden Cold-Load Insertion (+3 kg @ 250 s),PID,92.6,2.37,534.0,-0.05,7017.0,251683.0,3672.0,871.2,242.0,18.7
+4. Sudden Cold-Load Insertion (+3 kg @ 250 s),Fuzzy Logic,90.8,10.9,784.5,-0.82,10059.0,392154.0,551.0,864.3,240.09,21.8
+4. Sudden Cold-Load Insertion (+3 kg @ 250 s),FF+PID,93.9,2.86,556.0,-0.02,7147.0,268291.0,4128.0,871.6,242.1,9.9
+4. Sudden Cold-Load Insertion (+3 kg @ 250 s),MPC,85.2,0.42,375.5,-0.01,6343.0,248820.0,1390.0,871.5,242.09,25.5
+5. Ambient Temperature Variation,PID,151.0,0.91,217.0,-0.09,6846.0,315072.0,3842.0,782.9,217.46,15.0
+5. Ambient Temperature Variation,Fuzzy Logic,143.1,10.13,630.0,0.3,8927.0,415984.0,393.0,774.7,215.2,18.2
+5. Ambient Temperature Variation,FF+PID,163.9,0.96,201.5,-0.08,7535.0,351089.0,4509.0,777.9,216.07,0.1
+5. Ambient Temperature Variation,MPC,143.1,0.4,176.0,0.02,6469.0,313591.0,1378.0,784.6,217.96,19.4
+"6. Thermal Model Uncertainty (+25% C_eff, +31.25% h)",PID,208.9,0.56,298.5,-0.03,8973.0,414324.0,3468.0,1009.6,280.44,20.5
+"6. Thermal Model Uncertainty (+25% C_eff, +31.25% h)",Fuzzy Logic,198.6,8.29,663.5,0.57,11091.0,513324.0,398.0,1003.2,278.66,23.5
+"6. Thermal Model Uncertainty (+25% C_eff, +31.25% h)",FF+PID,202.0,1.62,275.0,-0.03,9036.0,419482.0,3496.0,1012.2,281.17,21.1
+"6. Thermal Model Uncertainty (+25% C_eff, +31.25% h)",MPC,198.6,0.69,244.0,-0.0,8655.0,412470.0,1172.0,1011.8,281.05,27.2
+7. Unmodeled Dynamics (6 s Dead Time + 2nd-Order Heater Lag),PID,161.7,0.17,242.0,0.0,8033.0,403061.0,2826.0,726.2,201.72,21.3
+7. Unmodeled Dynamics (6 s Dead Time + 2nd-Order Heater Lag),Fuzzy Logic,158.5,12.33,,-4.0,10984.0,502607.0,465.0,729.3,202.59,33.1
+7. Unmodeled Dynamics (6 s Dead Time + 2nd-Order Heater Lag),FF+PID,158.3,3.33,245.0,0.01,8032.0,405562.0,2821.0,727.9,202.19,24.7
+7. Unmodeled Dynamics (6 s Dead Time + 2nd-Order Heater Lag),MPC,158.2,4.04,,-0.65,8525.0,403447.0,1561.0,740.2,205.6,58.0
+8. Sensor Open-Circuit Fault & Safety Cutoff,PID,92.6,0.0,,25.58,6507.0,234105.0,1405.0,356.3,98.98,46.1
+8. Sensor Open-Circuit Fault & Safety Cutoff,Fuzzy Logic,90.8,10.9,,25.47,8438.0,349850.0,290.0,349.6,97.12,43.0
+8. Sensor Open-Circuit Fault & Safety Cutoff,FF+PID,93.9,0.83,,25.48,6566.0,250840.0,1884.0,356.8,99.11,30.5
+8. Sensor Open-Circuit Fault & Safety Cutoff,MPC,85.2,0.42,,25.42,6179.0,231777.0,466.0,359.6,99.89,51.0
